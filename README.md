@@ -3,7 +3,7 @@
 משיכה אוטומטית של תחזיות טמפרטורה מ-Open-Meteo לשש ערים, דרך GitHub Actions.
 
 ## מה רץ
-- `.github/workflows/fetch.yml` רץ כל שעה בדקה 30 (UTC), ואפשר גם להריץ ידנית (Run workflow).
+- `.github/workflows/fetch.yml` רץ פעמיים בשעה, בדקות 07 ו-37 (UTC), ואפשר גם להריץ ידנית (Run workflow).
 - `scripts/fetch.py` (Python בלי ספריות חיצוניות) קורא את קובצי ה-meta של 7 מודלים. אם יצאה ריצה חדשה של מודל כלשהו, או שזו שעת הגיבוי של UKMO (01/07/13/19 UTC), או שהמשיכה הקודמת נכשלה, הוא מושך את כל שש הערים.
 - המודלים בתחזית: ecmwf_ifs025, gfs, icon, jma, gem, meteofrance, ukmo, cma.
 - נשמר commit רק כשמשהו השתנה.
