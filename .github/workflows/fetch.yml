@@ -4,7 +4,7 @@ on:
   schedule:
     # Twice an hour, off the busy top of the hour. GitHub can delay or drop
     # scheduled runs, so the second slot is a safety net.
-    - cron: "7,37 * * * *"
+    - cron: "8,38 * * * *"
   workflow_dispatch:
 
 permissions:
