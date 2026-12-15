@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T14:44:39Z",
+  "last_run": "2026-12-15T04:31:13Z",
   "new_runs": [
     "ecmwf_ifs025",
     "ncep_gfs025",
@@ -22,6 +22,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-14T14:44:39Z",
+  "last_city_fetch": "2026-12-15T04:31:13Z",
   "error": null
 }
