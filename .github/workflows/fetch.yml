@@ -5,11 +5,18 @@ on:
     # Twice an hour, off the busy top of the hour. GitHub can delay or drop
     # scheduled runs, so the second slot is a safety net.
     - cron: "8,38 * * * *"
+  # GitHub has not been firing the cron for this repo, so each run also
+  # starts the next one itself (see the "chain" job below). The cron stays
+  # as a backup. To stop everything: Actions tab > fetch > Disable workflow.
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write  # lets the run start the next one
 
+# One run at a time. The chained run waits as "pending" for the few seconds
+# until this run ends; nothing is cancelled. If a backup cron run is also
+# pending, GitHub keeps only the newest pending run, so chains never pile up.
 concurrency:
   group: fetch
   cancel-in-progress: false
@@ -41,5 +48,31 @@ jobs:
           for i in 1 2 3; do
             git pull --rebase --quiet origin "${GITHUB_REF_NAME}" && git push && exit 0
             sleep 5
+          done
+          exit 1
+
+  # Starts the next run at the next :08 or :38 (UTC), even if the fetch failed.
+  chain:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Wait for the next slot
+        run: |
+          now=$(date -u +%s)
+          # Next minute 8 or 38 that is at least 2 minutes away.
+          t=$(( now - now % 1800 + 8*60 ))
+          while [ "$t" -lt $(( now + 120 )) ]; do t=$(( t + 1800 )); done
+          echo "Next run at $(date -u -d @"$t" +%H:%M:%SZ)"
+          sleep $(( t - now ))
+
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5; do
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/fetch.yml/dispatches" -f ref=main && exit 0
+            sleep 30
           done
           exit 1
