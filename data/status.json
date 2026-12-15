@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-15T21:38:08Z",
+  "last_run": "2026-12-15T22:08:08Z",
   "new_runs": [
-    "jma_gsm"
+    "dwd_icon"
   ],
   "fetch_reasons": [
-    "new runs: jma_gsm"
+    "new runs: dwd_icon"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-15T21:38:08Z",
+  "last_city_fetch": "2026-12-15T22:08:08Z",
   "error": null
 }
