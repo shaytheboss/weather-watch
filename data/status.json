@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-15T16:08:09Z",
+  "last_run": "2026-12-15T17:08:09Z",
   "new_runs": [
-    "dwd_icon",
-    "jma_gsm"
+    "meteofrance_arpege_world025"
   ],
   "fetch_reasons": [
-    "new runs: dwd_icon, jma_gsm"
+    "new runs: meteofrance_arpege_world025"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -17,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-15T16:08:09Z",
+  "last_city_fetch": "2026-12-15T17:08:09Z",
   "error": null
 }
