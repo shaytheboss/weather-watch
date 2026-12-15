@@ -1,18 +1,21 @@
 {
-  "last_run": "2026-12-15T07:38:10Z",
+  "last_run": "2026-12-15T08:38:09Z",
   "new_runs": [
-    "dwd_icon"
+    "ecmwf_ifs025"
   ],
   "fetch_reasons": [
-    "new runs: dwd_icon",
-    "UKMO backup hour"
+    "new runs: ecmwf_ifs025"
   ],
   "cities_fetched": true,
   "changed_cities": [
+    "MexicoCity",
+    "SaoPaulo",
     "Madrid",
-    "London"
+    "BuenosAires",
+    "London",
+    "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-15T07:38:10Z",
+  "last_city_fetch": "2026-12-15T08:38:09Z",
   "error": null
 }
