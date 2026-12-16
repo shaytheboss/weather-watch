@@ -161,21 +161,26 @@
           1797357600,
           1797369911,
           1797372488
+        ],
+        [
+          1797379200,
+          1797391878,
+          1797394092
         ]
       ],
-      "init": 1797357600,
-      "init_iso": "2026-12-15T18:00:00Z",
-      "availability": 1797369911,
-      "availability_iso": "2026-12-15T21:25:11Z",
-      "first_seen": 1797372488,
-      "first_seen_iso": "2026-12-15T22:08:08Z",
+      "init": 1797379200,
+      "init_iso": "2026-12-16T00:00:00Z",
+      "availability": 1797391878,
+      "availability_iso": "2026-12-16T03:31:18Z",
+      "first_seen": 1797394092,
+      "first_seen_iso": "2026-12-16T04:08:12Z",
       "meta": {
         "chunk_time_length": 253,
         "crs_wkt": "GEOGCRS[\"ICON Native Grid\",\n    DATUM[\"Sphere\",\n        ELLIPSOID[\"Sphere\",6371229,0]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]]",
-        "data_end_time": 1797793200,
-        "last_run_availability_time": 1797369911,
-        "last_run_initialisation_time": 1797357600,
-        "last_run_modification_time": 1797369911,
+        "data_end_time": 1798030800,
+        "last_run_availability_time": 1797391878,
+        "last_run_initialisation_time": 1797379200,
+        "last_run_modification_time": 1797391878,
         "temporal_resolution_seconds": 3600,
         "update_interval_seconds": 21600
       }
@@ -407,6 +412,6 @@
     }
   },
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-16T03:38:15Z",
-  "updated": "2026-12-16T03:38:15Z"
+  "last_city_fetch": "2026-12-16T04:08:12Z",
+  "updated": "2026-12-16T04:08:12Z"
 }
