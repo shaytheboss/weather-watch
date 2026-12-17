@@ -1,21 +1,17 @@
 {
-  "last_run": "2026-12-17T11:38:09Z",
+  "last_run": "2026-12-17T12:38:08Z",
   "new_runs": [
-    "dwd_icon"
+    "ncep_gfs025"
   ],
   "fetch_reasons": [
-    "new runs: dwd_icon"
+    "new runs: ncep_gfs025"
   ],
   "cities_fetched": true,
   "changed_cities": [
-    "MexicoCity",
-    "SaoPaulo",
     "Madrid",
-    "BuenosAires",
-    "London",
-    "Panama"
+    "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-17T11:38:09Z",
+  "last_city_fetch": "2026-12-17T12:38:08Z",
   "error": null
 }
