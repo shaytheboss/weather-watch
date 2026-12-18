@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T07:08:12Z",
+  "last_run": "2026-12-18T07:38:13Z",
   "new_runs": [],
   "fetch_reasons": [
     "UKMO backup hour"
@@ -10,6 +10,6 @@
     "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-18T07:08:12Z",
+  "last_city_fetch": "2026-12-18T07:38:13Z",
   "error": null
 }
