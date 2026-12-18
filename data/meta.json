@@ -371,21 +371,26 @@
           1797508800,
           1797543185,
           1797543495
+        ],
+        [
+          1797530400,
+          1797564707,
+          1797565107
         ]
       ],
-      "init": 1797508800,
-      "init_iso": "2026-12-17T12:00:00Z",
-      "availability": 1797543185,
-      "availability_iso": "2026-12-17T21:33:05Z",
-      "first_seen": 1797543495,
-      "first_seen_iso": "2026-12-17T21:38:15Z",
+      "init": 1797530400,
+      "init_iso": "2026-12-17T18:00:00Z",
+      "availability": 1797564707,
+      "availability_iso": "2026-12-18T03:31:47Z",
+      "first_seen": 1797565107,
+      "first_seen_iso": "2026-12-18T03:38:27Z",
       "meta": {
         "chunk_time_length": 110,
         "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90.0,-180.0,90.0,179.5]]]",
-        "data_end_time": 1798480800,
-        "last_run_availability_time": 1797543185,
-        "last_run_initialisation_time": 1797508800,
-        "last_run_modification_time": 1797543185,
+        "data_end_time": 1798027200,
+        "last_run_availability_time": 1797564707,
+        "last_run_initialisation_time": 1797530400,
+        "last_run_modification_time": 1797564707,
         "temporal_resolution_seconds": 21600,
         "update_interval_seconds": 21600
       }
@@ -682,6 +687,6 @@
     }
   },
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-18T03:08:13Z",
-  "updated": "2026-12-18T03:08:13Z"
+  "last_city_fetch": "2026-12-18T03:38:27Z",
+  "updated": "2026-12-18T03:38:27Z"
 }
