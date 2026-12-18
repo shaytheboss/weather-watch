@@ -1,11 +1,10 @@
 {
-  "last_run": "2026-12-18T13:38:12Z",
+  "last_run": "2026-12-18T14:08:12Z",
   "new_runs": [
-    "ecmwf_ifs025"
+    "cma_grapes_global"
   ],
   "fetch_reasons": [
-    "new runs: ecmwf_ifs025",
-    "UKMO backup hour"
+    "new runs: cma_grapes_global"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -17,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-18T13:38:12Z",
+  "last_city_fetch": "2026-12-18T14:08:12Z",
   "error": null
 }
