@@ -946,7 +946,7 @@
       }
     }
   },
-  "pending_city_fetch": true,
-  "last_city_fetch": "2026-12-19T22:38:22Z",
-  "updated": "2026-12-19T23:38:23Z"
+  "pending_city_fetch": false,
+  "last_city_fetch": "2026-12-20T00:08:13Z",
+  "updated": "2026-12-20T00:08:13Z"
 }
