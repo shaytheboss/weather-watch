@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-20T02:38:11Z",
+  "last_run": "2026-12-20T03:38:29Z",
   "new_runs": [
-    "ukmo_global_deterministic_10km"
+    "jma_gsm"
   ],
   "fetch_reasons": [
-    "new runs: ukmo_global_deterministic_10km"
+    "new runs: jma_gsm"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-20T02:38:11Z",
+  "last_city_fetch": "2026-12-20T03:38:29Z",
   "error": null
 }
