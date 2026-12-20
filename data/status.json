@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-20T00:08:13Z",
+  "last_run": "2026-12-20T01:08:13Z",
   "new_runs": [],
   "fetch_reasons": [
-    "previous city fetch failed"
+    "UKMO backup hour"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -14,6 +14,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-20T00:08:13Z",
+  "last_city_fetch": "2026-12-20T01:08:13Z",
   "error": null
 }
