@@ -1,14 +1,19 @@
 {
-  "last_run": "2026-12-20T20:38:30Z",
-  "new_runs": [
-    "ecmwf_ifs025"
-  ],
+  "last_run": "2026-12-20T21:08:11Z",
+  "new_runs": [],
   "fetch_reasons": [
-    "new runs: ecmwf_ifs025"
+    "previous city fetch failed"
   ],
   "cities_fetched": true,
-  "changed_cities": [],
-  "pending_city_fetch": true,
-  "last_city_fetch": "2026-12-20T20:08:13Z",
-  "error": "MexicoCity: daily limit (HTTP 429: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"})"
+  "changed_cities": [
+    "MexicoCity",
+    "SaoPaulo",
+    "Madrid",
+    "BuenosAires",
+    "London",
+    "Panama"
+  ],
+  "pending_city_fetch": false,
+  "last_city_fetch": "2026-12-20T21:08:11Z",
+  "error": null
 }
