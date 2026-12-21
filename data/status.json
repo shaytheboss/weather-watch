@@ -1,22 +1,16 @@
 {
-  "last_run": "2026-12-21T20:38:16Z",
+  "last_run": "2026-12-21T21:08:32Z",
   "new_runs": [
-    "ecmwf_ifs025",
-    "cma_grapes_global"
+    "ukmo_global_deterministic_10km"
   ],
   "fetch_reasons": [
-    "new runs: ecmwf_ifs025, cma_grapes_global"
+    "new runs: ukmo_global_deterministic_10km"
   ],
   "cities_fetched": true,
   "changed_cities": [
-    "MexicoCity",
-    "SaoPaulo",
-    "Madrid",
-    "BuenosAires",
-    "London",
-    "Panama"
+    "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-21T20:38:16Z",
+  "last_city_fetch": "2026-12-21T21:08:32Z",
   "error": null
 }
