@@ -1,10 +1,7 @@
 {
-  "last_run": "2026-12-21T19:08:11Z",
-  "new_runs": [
-    "ncep_gfs025"
-  ],
+  "last_run": "2026-12-21T19:38:11Z",
+  "new_runs": [],
   "fetch_reasons": [
-    "new runs: ncep_gfs025",
     "UKMO backup hour"
   ],
   "cities_fetched": true,
@@ -13,6 +10,6 @@
     "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-21T19:08:11Z",
+  "last_city_fetch": "2026-12-21T19:38:11Z",
   "error": null
 }
