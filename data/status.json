@@ -1,10 +1,11 @@
 {
-  "last_run": "2026-12-21T10:08:13Z",
+  "last_run": "2026-12-21T10:38:13Z",
   "new_runs": [
-    "ukmo_global_deterministic_10km"
+    "dwd_icon",
+    "cma_grapes_global"
   ],
   "fetch_reasons": [
-    "new runs: ukmo_global_deterministic_10km"
+    "new runs: dwd_icon, cma_grapes_global"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +17,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-21T10:08:13Z",
+  "last_city_fetch": "2026-12-21T10:38:13Z",
   "error": null
 }
