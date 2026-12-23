@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-23T20:38:15Z",
+  "last_run": "2026-12-23T21:08:11Z",
   "new_runs": [
-    "ecmwf_ifs025"
+    "ukmo_global_deterministic_10km"
   ],
   "fetch_reasons": [
-    "new runs: ecmwf_ifs025"
+    "new runs: ukmo_global_deterministic_10km"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-23T20:38:15Z",
+  "last_city_fetch": "2026-12-23T21:08:11Z",
   "error": null
 }
