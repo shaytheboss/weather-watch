@@ -1,20 +1,21 @@
 {
-  "last_run": "2026-12-26T19:41:24Z",
+  "last_run": "2026-12-26T20:08:15Z",
   "new_runs": [
-    "ncep_gfs025"
+    "cma_grapes_global"
   ],
   "fetch_reasons": [
-    "new runs: ncep_gfs025",
-    "UKMO backup hour"
+    "new runs: cma_grapes_global"
   ],
   "cities_fetched": true,
   "changed_cities": [
+    "MexicoCity",
     "SaoPaulo",
     "Madrid",
     "BuenosAires",
-    "London"
+    "London",
+    "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-26T19:41:24Z",
+  "last_city_fetch": "2026-12-26T20:08:15Z",
   "error": null
 }
