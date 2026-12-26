@@ -1,10 +1,11 @@
 {
-  "last_run": "2026-12-26T04:38:12Z",
+  "last_run": "2026-12-26T06:08:12Z",
   "new_runs": [
-    "meteofrance_arpege_world025"
+    "ncep_gfs025",
+    "dwd_icon"
   ],
   "fetch_reasons": [
-    "new runs: meteofrance_arpege_world025"
+    "new runs: ncep_gfs025, dwd_icon"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +17,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2026-12-26T04:38:12Z",
+  "last_city_fetch": "2026-12-26T06:08:12Z",
   "error": null
 }
