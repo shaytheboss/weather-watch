@@ -1,21 +1,15 @@
 {
-  "last_run": "2027-01-01T00:38:29Z",
-  "new_runs": [
-    "cma_grapes_global"
-  ],
+  "last_run": "2027-01-01T01:08:07Z",
+  "new_runs": [],
   "fetch_reasons": [
-    "new runs: cma_grapes_global"
+    "UKMO backup hour"
   ],
   "cities_fetched": true,
   "changed_cities": [
-    "MexicoCity",
-    "SaoPaulo",
     "Madrid",
-    "BuenosAires",
-    "London",
-    "Panama"
+    "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2027-01-01T00:38:29Z",
+  "last_city_fetch": "2027-01-01T01:08:07Z",
   "error": null
 }
