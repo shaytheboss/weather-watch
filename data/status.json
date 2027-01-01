@@ -1,10 +1,10 @@
 {
-  "last_run": "2027-01-01T17:08:09Z",
+  "last_run": "2027-01-01T18:38:07Z",
   "new_runs": [
-    "jma_gsm"
+    "ncep_gfs025"
   ],
   "fetch_reasons": [
-    "new runs: jma_gsm"
+    "new runs: ncep_gfs025"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -16,6 +16,6 @@
     "Panama"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2027-01-01T17:08:09Z",
+  "last_city_fetch": "2027-01-01T18:38:07Z",
   "error": null
 }
