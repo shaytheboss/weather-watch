@@ -1,8 +1,10 @@
 {
-  "last_run": "2027-01-02T07:38:09Z",
-  "new_runs": [],
+  "last_run": "2027-01-02T08:38:09Z",
+  "new_runs": [
+    "ecmwf_ifs025"
+  ],
   "fetch_reasons": [
-    "UKMO backup hour"
+    "new runs: ecmwf_ifs025"
   ],
   "cities_fetched": true,
   "changed_cities": [
@@ -10,6 +12,6 @@
     "London"
   ],
   "pending_city_fetch": false,
-  "last_city_fetch": "2027-01-02T07:38:09Z",
+  "last_city_fetch": "2027-01-02T08:38:09Z",
   "error": null
 }
