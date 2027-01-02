@@ -1283,11 +1283,6 @@
     "meteofrance_arpege_world025": {
       "history": [
         [
-          1797552000,
-          1797568059,
-          1797570488
-        ],
-        [
           1797573600,
           1797592916,
           1797593887
@@ -1581,21 +1576,26 @@
           1798826400,
           1798843163,
           1798844899
+        ],
+        [
+          1798848000,
+          1798863229,
+          1798864687
         ]
       ],
-      "init": 1798826400,
-      "init_iso": "2027-01-01T18:00:00Z",
-      "availability": 1798843163,
-      "availability_iso": "2027-01-01T22:39:23Z",
-      "first_seen": 1798844899,
-      "first_seen_iso": "2027-01-01T23:08:19Z",
+      "init": 1798848000,
+      "init_iso": "2027-01-02T00:00:00Z",
+      "availability": 1798863229,
+      "availability_iso": "2027-01-02T04:13:49Z",
+      "first_seen": 1798864687,
+      "first_seen_iso": "2027-01-02T04:38:07Z",
       "meta": {
         "chunk_time_length": 210,
         "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90.0,-180.0,90.0,179.75]]]",
-        "data_end_time": 1799197200,
-        "last_run_availability_time": 1798843163,
-        "last_run_initialisation_time": 1798826400,
-        "last_run_modification_time": 1798843163,
+        "data_end_time": 1799218800,
+        "last_run_availability_time": 1798863229,
+        "last_run_initialisation_time": 1798848000,
+        "last_run_modification_time": 1798863229,
         "temporal_resolution_seconds": 3600,
         "update_interval_seconds": 21600
       }
@@ -2242,6 +2242,6 @@
     }
   },
   "pending_city_fetch": false,
-  "last_city_fetch": "2027-01-02T03:38:08Z",
-  "updated": "2027-01-02T03:38:08Z"
+  "last_city_fetch": "2027-01-02T04:38:07Z",
+  "updated": "2027-01-02T04:38:07Z"
 }
