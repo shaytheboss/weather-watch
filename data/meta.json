@@ -1603,11 +1603,6 @@
     "ukmo_global_deterministic_10km": {
       "history": [
         [
-          1797552000,
-          1797579758,
-          1797586704
-        ],
-        [
           1797573600,
           1797599296,
           1797606513
@@ -1901,21 +1896,26 @@
           1798848000,
           1798873648,
           1798880890
+        ],
+        [
+          1798869600,
+          1798894456,
+          1798897089
         ]
       ],
-      "init": 1798848000,
-      "init_iso": "2027-01-02T00:00:00Z",
-      "availability": 1798873648,
-      "availability_iso": "2027-01-02T07:07:28Z",
-      "first_seen": 1798880890,
-      "first_seen_iso": "2027-01-02T09:08:10Z",
+      "init": 1798869600,
+      "init_iso": "2027-01-02T06:00:00Z",
+      "availability": 1798894456,
+      "availability_iso": "2027-01-02T12:54:16Z",
+      "first_seen": 1798897089,
+      "first_seen_iso": "2027-01-02T13:38:09Z",
       "meta": {
         "chunk_time_length": 193,
         "crs_wkt": "GEOGCRS[\"WGS 84\",\n    DATUM[\"World Geodetic System 1984\",\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563]],\n    CS[ellipsoidal,2],\n        AXIS[\"latitude\",north],\n        AXIS[\"longitude\",east],\n        ANGLEUNIT[\"degree\",0.0174532925199433]\n    USAGE[\n        SCOPE[\"grid\"],\n        BBOX[-90.0,-180.0,89.90625,179.85938]]]",
-        "data_end_time": 1799456400,
-        "last_run_availability_time": 1798873648,
-        "last_run_initialisation_time": 1798848000,
-        "last_run_modification_time": 1798873648,
+        "data_end_time": 1799089200,
+        "last_run_availability_time": 1798894456,
+        "last_run_initialisation_time": 1798869600,
+        "last_run_modification_time": 1798894456,
         "temporal_resolution_seconds": 3600,
         "update_interval_seconds": 21600
       }
@@ -2242,6 +2242,6 @@
     }
   },
   "pending_city_fetch": false,
-  "last_city_fetch": "2027-01-02T13:08:09Z",
-  "updated": "2027-01-02T13:08:09Z"
+  "last_city_fetch": "2027-01-02T13:38:09Z",
+  "updated": "2027-01-02T13:38:09Z"
 }
